@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/browserslist-config",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "Shareable Browserslist target configuration rules",
   "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "Apache-2.0 OR MIT",
@@ -53,7 +53,7 @@
     "browserslist": ">=4.0.0"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.9",
+    "@sebastienrousseau/config-kit": "^0.0.10",
     "browserslist": "^4.28.9"
   },
   "engines": {
